@@ -1,58 +1,59 @@
 {
   "status": "incomplete",
-  "generated_at": "2026-11-16T04:45:34.907208+00:00",
-  "products_checked": 1838,
-  "verified_products": 1358,
-  "qualifying_deals": 303,
+  "generated_at": "2026-12-03T21:26:24.618054+00:00",
+  "products_checked": 1115,
+  "verified_products": 834,
+  "qualifying_deals": 171,
   "retailers": {
     "myer": {
       "name": "Myer",
-      "product_urls_discovered": 409,
-      "products_with_prices_checked": 409,
-      "verified_products": 283,
-      "qualifying_deals": 97,
+      "product_urls_discovered": 236,
+      "products_with_prices_checked": 236,
+      "verified_products": 160,
+      "qualifying_deals": 156,
       "status": "complete",
       "errors": [],
       "no_data": false
     },
     "bigw": {
       "name": "BIG W",
-      "product_urls_discovered": 477,
-      "products_with_prices_checked": 477,
-      "verified_products": 301,
-      "qualifying_deals": 194,
-      "status": "complete",
-      "errors": [],
-      "no_data": false,
-      "source": "Local Playwright browser on user's Mac"
-    },
-    "target": {
-      "name": "Target",
-      "product_urls_discovered": 494,
-      "products_with_prices_checked": 491,
-      "verified_products": 313,
-      "qualifying_deals": 12,
-      "status": "complete",
-      "errors": [],
-      "no_data": false
-    },
-    "kmart": {
-      "name": "Kmart",
       "product_urls_discovered": 0,
       "products_with_prices_checked": 0,
       "verified_products": 0,
       "qualifying_deals": 0,
       "status": "incomplete",
       "errors": [
-        "Kmart catalogue page 1: HTTP 403 (https://www.kmart.com.au/category/toys/shop-all-lego/)"
+        "BIG W catalogue page 1: RuntimeError: direct catalogue requests failed (https://www.bigw.com.au/toys/lego/c/6822101: ReadTimeout/ConnectTimeout; https://www.bigw.com.au/c/6822101: ReadTimeout/ConnectTimeout); browser retries failed (https://www.bigw.com.au/toys/lego/c/6822101: TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.bigw.com.au/toys/lego/c/6822101\", waiting until \"commit\"\n; https://www.bigw.com.au/c/6822101: TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.bigw.com.au/c/6822101\", waiting until \"commit\"\n) (https://www.bigw.com.au/toys/lego/c/6822101)",
+        "BIG W catalogue page 2: RuntimeError: direct catalogue requests failed (https://www.bigw.com.au/toys/lego/c/6822101?page=2&pp=1: ReadTimeout/ConnectTimeout; https://www.bigw.com.au/c/6822101?page=2&pp=1: ReadTimeout/ConnectTimeout); browser retries failed (https://www.bigw.com.au/toys/lego/c/6822101?page=2&pp=1: TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.bigw.com.au/toys/lego/c/6822101?page=2&pp=1\", waiting until \"commit\"\n; https://www.bigw.com.au/c/6822101?page=2&pp=1: TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.bigw.com.au/c/6822101?page=2&pp=1\", waiting until \"commit\"\n) (https://www.bigw.com.au/toys/lego/c/6822101?page=2&pp=1)",
+        "BIG W catalogue stopped after 2 consecutive page-fetch failures; the retailer host appears unreachable from this GitHub Actions runner."
       ],
+      "no_data": true
+    },
+    "target": {
+      "name": "Target",
+      "product_urls_discovered": 467,
+      "products_with_prices_checked": 464,
+      "verified_products": 259,
+      "qualifying_deals": 15,
+      "status": "complete",
+      "errors": [],
+      "no_data": false
+    },
+    "kmart": {
+      "name": "Kmart",
+      "product_urls_discovered": 10,
+      "products_with_prices_checked": 0,
+      "verified_products": 0,
+      "qualifying_deals": 0,
+      "status": "incomplete",
+      "errors": [],
       "no_data": true
     },
     "bricksmegastore": {
       "name": "Bricks Megastore",
-      "product_urls_discovered": 461,
-      "products_with_prices_checked": 461,
-      "verified_products": 461,
+      "product_urls_discovered": 415,
+      "products_with_prices_checked": 415,
+      "verified_products": 415,
       "qualifying_deals": 0,
       "status": "complete",
       "errors": [],
@@ -66,7 +67,6 @@
       "qualifying_deals": 0,
       "status": "incomplete",
       "errors": [
-        "David Jones browser catalogue fallback: RuntimeError: browser returned an unexpectedly short page (997 bytes) (https://www.davidjones.com/brand/lego)",
         "David Jones catalogue returned no product links after normal and browser fetch (https://www.davidjones.com/brand/lego)."
       ],
       "no_data": true
@@ -86,25 +86,31 @@
   },
   "stores_with_no_data": [
     {
+      "retailer": "bigw",
+      "name": "BIG W",
+      "reason": "No product URLs discovered"
+    },
+    {
       "retailer": "kmart",
       "name": "Kmart",
-      "reason": "No usable data"
+      "reason": "No product prices could be read"
     },
     {
       "retailer": "davidjones",
       "name": "David Jones",
-      "reason": "No usable data"
+      "reason": "No product URLs discovered"
     },
     {
       "retailer": "ebgames",
       "name": "EB Games",
-      "reason": "No usable data"
+      "reason": "No product URLs discovered"
     }
   ],
-  "message": "BIG W refreshed locally; other retailer records were preserved.",
+  "message": "Only independently verified retailer prices and matching Australian LEGO RRPs qualify as deals.",
   "errors": [
-    "Kmart catalogue page 1: HTTP 403 (https://www.kmart.com.au/category/toys/shop-all-lego/)",
-    "David Jones browser catalogue fallback: RuntimeError: browser returned an unexpectedly short page (997 bytes) (https://www.davidjones.com/brand/lego)",
+    "BIG W catalogue page 1: RuntimeError: direct catalogue requests failed (https://www.bigw.com.au/toys/lego/c/6822101: ReadTimeout/ConnectTimeout; https://www.bigw.com.au/c/6822101: ReadTimeout/ConnectTimeout); browser retries failed (https://www.bigw.com.au/toys/lego/c/6822101: TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.bigw.com.au/toys/lego/c/6822101\", waiting until \"commit\"\n; https://www.bigw.com.au/c/6822101: TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.bigw.com.au/c/6822101\", waiting until \"commit\"\n) (https://www.bigw.com.au/toys/lego/c/6822101)",
+    "BIG W catalogue page 2: RuntimeError: direct catalogue requests failed (https://www.bigw.com.au/toys/lego/c/6822101?page=2&pp=1: ReadTimeout/ConnectTimeout; https://www.bigw.com.au/c/6822101?page=2&pp=1: ReadTimeout/ConnectTimeout); browser retries failed (https://www.bigw.com.au/toys/lego/c/6822101?page=2&pp=1: TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.bigw.com.au/toys/lego/c/6822101?page=2&pp=1\", waiting until \"commit\"\n; https://www.bigw.com.au/c/6822101?page=2&pp=1: TimeoutError: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.bigw.com.au/c/6822101?page=2&pp=1\", waiting until \"commit\"\n) (https://www.bigw.com.au/toys/lego/c/6822101?page=2&pp=1)",
+    "BIG W catalogue stopped after 2 consecutive page-fetch failures; the retailer host appears unreachable from this GitHub Actions runner.",
     "David Jones catalogue returned no product links after normal and browser fetch (https://www.davidjones.com/brand/lego).",
     "EB Games catalogue page 1: HTTP 403 (https://www.ebgames.com.au/featured/lego)"
   ]

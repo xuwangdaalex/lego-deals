@@ -120,6 +120,13 @@
       "verified_products": 1358,
       "qualifying_deals": 303,
       "source": "Local BIG W refresh"
+    },
+    {
+      "generated_at": "2026-12-03T21:26:24.618054+00:00",
+      "status": "incomplete",
+      "products_checked": 1115,
+      "verified_products": 834,
+      "qualifying_deals": 171
     }
   ]
 }
